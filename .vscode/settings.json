@@ -1,0 +1,13 @@
+{
+  "java.project.sourcePaths": ["."],
+  "java.project.referencedLibraries": [
+    "c:\\Users\\pnyam\\Desktop\\capstone-project-main\\lib\\opencv-4.7.0-1.5.9.jar",
+
+    "c:\\Users\\pnyam\\Desktop\\capstone-project-main\\lib\\javacv-1.5.9.jar",
+    "c:\\Users\\pnyam\\Desktop\\capstone-project-main\\lib\\ffmpeg-6.0-1.5.9.jar",
+    "c:\\Users\\pnyam\\Desktop\\capstone-project-main\\lib\\opencv-4.7.0-1.5.9-windows-x86_64.jar",
+    "c:\\Users\\pnyam\\Desktop\\capstone-project-main\\lib\\ffmpeg-6.0-1.5.9-windows-x86_64.jar",
+    "c:\\Users\\pnyam\\Desktop\\capstone-project-main\\lib\\javacpp-1.5.9.jar"
+  ],
+  "java.project.outputPath": ""
+}
